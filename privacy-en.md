@@ -11,9 +11,11 @@ SEVEN DOT, LIMITED LIABILITY COMPANY ("we", "us") respects your privacy. This po
 
 ## 1. Information We Collect
 
-**We do not collect any information about your use of the App.**
+**We do not collect any information about your clipboard content, pinboard content, search queries, or text processed by AI Transform.**
 
-The App makes no network connections of any kind. Nothing about your usage, clipboard content, or device is ever sent to our servers or to any third party. The App contains no analytics SDK and no advertising SDK.
+The direct-sale version (Developer ID distribution) makes no network connections of any kind. Nothing about your usage, clipboard content, or device is ever sent to our servers or to any third party.
+
+The Mac App Store version includes the RevenueCat (RevenueCat, Inc.) SDK to manage purchases/subscriptions and for sales analytics; only purchase transaction information is sent to RevenueCat (see Section 5, "Sharing With Third Parties," for details). Your clipboard content, pinboard content, search queries, and text processed by AI Transform are never sent externally in either version. The App contains no analytics SDK and no advertising SDK.
 
 ## 2. Information Stored On Your Device
 
@@ -46,7 +48,13 @@ This detection relies on pattern matching and heuristics (known token formats an
 
 ## 5. Sharing With Third Parties
 
-We do not share, sell, or otherwise disclose your information to third parties. The App does not bundle any third-party advertising, analytics, or crash-reporting framework that transmits data externally.
+We never sell your information. Except for the service provider (subprocessor) described below, we do not share or otherwise disclose your information to third parties.
+
+The Mac App Store version bundles the RevenueCat, Inc. ("RevenueCat") SDK to manage subscription/purchase status and for sales analytics. Only purchase transaction information is sent to RevenueCat; your clipboard content, pinboard content, search queries, and text processed by AI Transform are never sent. See RevenueCat's privacy policy at https://www.revenuecat.com/privacy.
+
+The direct-sale version (Developer ID distribution) does not include the RevenueCat SDK, and no such transmission occurs.
+
+Other than as described above, the App does not bundle any third-party advertising, analytics, or crash-reporting framework that transmits data externally.
 
 ## 6. AI Transform Feature
 

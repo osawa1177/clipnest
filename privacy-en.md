@@ -1,13 +1,13 @@
 ---
-title: Clipnest Privacy Policy
+title: Pastedana Privacy Policy
 permalink: /privacy/en/
 ---
 
-# Clipnest Privacy Policy
+# Pastedana Privacy Policy
 
 Last updated: August 9, 2026
 
-SEVEN DOT, LIMITED LIABILITY COMPANY ("we", "us") respects your privacy. This policy explains what information the macOS application "Clipnest" ("the App") handles.
+SEVEN DOT, LIMITED LIABILITY COMPANY ("we", "us") respects your privacy. This policy explains what information the macOS application "Pastedana" ("the App") handles.
 
 ## 1. Information We Collect
 
@@ -64,11 +64,11 @@ The App's "AI Transform" feature (summarize, translate, bulletize, and rewrite-p
 
 Pro is available through three plans. All purchases and billing are processed entirely through Apple's StoreKit.
 
-- Monthly (auto-renewable subscription, product ID `jp.co.sevendot.clipnest.pro.monthly`): ¥500/month, with a 1-week free trial
-- Yearly (auto-renewable subscription, product ID `jp.co.sevendot.clipnest.pro.yearly`): ¥4,000/year, with a 1-week free trial
-- Lifetime (non-consumable In-App Purchase, product ID `jp.co.sevendot.clipnest.pro.lifetime`): ¥12,000, with no free trial
+- Monthly (auto-renewable subscription): ¥500/month, with a 1-week free trial
+- Yearly (auto-renewable subscription): ¥4,000/year, with a 1-week free trial
+- Lifetime (non-consumable In-App Purchase): ¥12,000, with no free trial
 
-The Monthly and Yearly plans belong to the "Clipnest Pro" subscription group and can be managed or cancelled at any time from your Apple ID's Subscriptions settings. If you don't cancel before the free trial ends, the subscription automatically renews and your Apple ID is charged. If you cancel, the App reverts to the free tier's limits (10 history items, 1 pinboard).
+The Monthly and Yearly plans belong to the "Pastedana Pro" subscription group and can be managed or cancelled at any time from your Apple ID's Subscriptions settings. If you don't cancel before the free trial ends, the subscription automatically renews and your Apple ID is charged. If you cancel, the App reverts to the free tier's limits (10 history items, 1 pinboard).
 
 All purchase processing and subscription management/cancellation is handled entirely by Apple's App Store / StoreKit. We never receive or store payment information (such as credit card numbers).
 
